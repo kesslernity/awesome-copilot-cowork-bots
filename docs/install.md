@@ -82,3 +82,30 @@ documentation. Test in your tenant before planning around them:
 - Does the folder name match the frontmatter `name`?
 - Are you on mobile? Custom skills are not supported there.
 - Has an admin enabled Cowork for you at all?
+
+## If the bot is not picked, or ignores your settings
+
+The skill is listed but the run does not go the way you expected. Five checks, in this order:
+
+1. **Use the description's words.** Cowork picks a skill by matching your request against the
+   `description` in its frontmatter. Ask for the job in the words that description uses before
+   you change anything else.
+2. **Start a new conversation after any edit.** Changes to `references/config.md` apply to new
+   sessions only, so a conversation that was open before the edit still uses the old file.
+3. **Edit the copy Cowork reads.** Cowork saves an uploaded skill to your OneDrive at
+   `/Documents/Cowork/skills/`. Editing the zip you downloaded changes nothing until you upload
+   it again; or edit `references/config.md` in place in that OneDrive folder.
+4. **An empty report can be the right answer.** Every bot here is built to report nothing when
+   nothing changed, rather than invent a finding. Check the thresholds, names and projects in
+   `config.md` before treating silence as a fault.
+5. **A trigger that never fires.** Event-driven tasks fire only on an incoming email, a Teams
+   channel message or a Teams chat message. A bot that has to watch a file, a SharePoint library
+   or a calendar runs on a schedule, or belongs in Power Automate.
+
+Drafts that were not sent are not a fault either: sending, posting and deleting wait for an
+approval you give each time.
+
+Optional, paid: if you are rewriting a `SKILL.md` and it still does not behave, the
+[Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=setup_guide&utm_campaign=cowork_bots_repo&utm_content=design_guide_setup_guide),
+$19, covers twelve patterns for writing an instruction block, and the failure modes behind each
+one. None of the checks above needs it. I am the author and the seller.
