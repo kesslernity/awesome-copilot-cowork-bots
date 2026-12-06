@@ -93,8 +93,9 @@ The skill is listed but the run does not go the way you expected. Five checks, i
 2. **Start a new conversation after any edit.** Changes to `references/config.md` apply to new
    sessions only, so a conversation that was open before the edit still uses the old file.
 3. **Edit the copy Cowork reads.** Cowork saves an uploaded skill to your OneDrive at
-   `/Documents/Cowork/skills/`. Editing the zip you downloaded changes nothing until you upload
-   it again; or edit `references/config.md` in place in that OneDrive folder.
+   `/Documents/Cowork/skills/`. Either edit `references/config.md` in place in that OneDrive
+   folder, or edit the zip you downloaded and upload it again. Editing the local zip alone changes
+   nothing.
 4. **An empty report can be the right answer.** Every bot here is built to report nothing when
    nothing changed, rather than invent a finding. Check the thresholds, names and projects in
    `config.md` before treating silence as a fault.
