@@ -117,6 +117,15 @@ def pack_readme(pack, bots):
     out.append(f"This pack costs **{len(bots)} of your 50 custom skills**. Scheduling is optional "
                f"on every bot; each schedule you create costs one of your 25.")
     out.append("")
+    # One optional paid line, after the install steps and never above them. The README already
+    # names this guide as the closest paid thing to what a SKILL.md here does.
+    guide_url = (f"https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page"
+                 f"&utm_campaign=cowork_bots_repo&utm_content=design_guide_pack_{pack.replace('-', '_')}")
+    out.append(f"Optional, paid: if you edit a bot's `SKILL.md` for your own team and it stops "
+               f"behaving, the [Agent Instruction Block Design Guide]({guide_url}), $19, covers "
+               f"twelve patterns for writing an instruction block, and the failure modes behind "
+               f"each one. I am the author and the seller.")
+    out.append("")
     return "\n".join(out)
 
 
