@@ -1,112 +1,43 @@
 # Copilot Cowork Bots
 
-Agent designs that work inside the Microsoft 365 boundary: your identity, your permissions, your
-approval gates, your audit trail.
-
-[![GitHub stars](https://img.shields.io/github/stars/kesslernity/awesome-copilot-cowork-bots?style=flat-square)](https://github.com/kesslernity/awesome-copilot-cowork-bots/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
-[![23 bots in 8 packs](https://img.shields.io/badge/bots-23%20in%208%20packs-blue.svg?style=flat-square)](#the-catalog)
-[![One-page PDF per bot](https://img.shields.io/badge/guides-one%20page%20per%20bot-orange.svg?style=flat-square)](guides/)
+**23 ready-made helpers for Copilot Cowork, each keeping an eye on one part of your work:** your calendar, unpaid invoices, expense claims, open project questions, a customer account. Each one reads and prepares. It sends, posts or deletes nothing until you say yes.
 
 > 🌐 **Prefer the web version?** All 23 bots on one page, nothing to clone, every guide
 > downloadable: **[kesslernity.com/cowork-bots](https://www.kesslernity.com/cowork-bots?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=hero_site)**
 
-Cowork can send an email, post in Teams, create a document and run a multistep job while you are
-not watching. That is useful and it is also the reason every bot here ships **read-and-prepare
-first**, with sending, posting and deleting behind an approval you give each time. The governance
-is not a disclaimer at the bottom of this file. It is the design.
+## Try one now
 
-The designs are adapted from patterns proven in **Grok Bot**, which is reached through X
-Subscription tiers and Cursor plans and runs on Cursor-operated infrastructure. Credit where it is
-due: their documentation's discipline, automate preparation before execution, define the no-data
-case, create a routine only once failure cases are defined, is better than most material written
-about Copilot. What changed in the move is set out honestly in
-[docs/conversion-guide.md](docs/conversion-guide.md), including the four of their seven published
-roles that **do not port at all**.
+1. Download [calendar-defender.zip](dist/calendar-defender.zip).
+2. In Cowork, open **Customize** in the left menu, then the **Skills** tab. Select the arrow next to **Add**, then **Upload skill**, and choose the file.
+3. Start a **new** conversation and type:
 
-Not affiliated with, or endorsed by, Microsoft, xAI or Cursor.
+```
+Review my calendar for next week and find the conflicts.
+```
 
-**Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=hero)
-is the four-step loop every bot below sits on top of. One page, printable. Turning Cowork on for
-the first time rather than installing a bot into it? The
-[Day-0 Readiness Gate](https://www.kesslernity.com/copilot-day0-readiness?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=day0)
-is the eight pass-or-fail checks to settle first.
-
-**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
-
----
+You get a list of double-bookings, meetings with no agenda and lost focus time, with suggested changes. It moves nothing.
 
 ## What you need
 
-- A **Microsoft 365 Copilot** license, and **Cowork enabled by your admin**. Since general
-  availability that means usage-based billing switched on plus a **spending policy that selects
-  Cowork**, in Microsoft 365 admin center, Copilot, Cost management. The per-agent allow list
-  from the preview is deprecated.
-- 🔴 **That policy is an access control, not only a budget.** Anyone in its scope can use Cowork
-  however small the limit; a one-credit limit still grants access. Enforcement is asynchronous,
-  so a cap is a boundary rather than an instant stop.
-- Cowork bills **Copilot Credits**: model responses, tool and skill calls and browser tasks all
-  count.
-- Cowork is limited to **Anthropic-supported regions**.
-- **Cowork runs on mobile; uploaded custom skills do not.** Install and run these on a laptop.
+- **Microsoft 365 Copilot with Cowork switched on.** Your IT team turns Cowork on, and it is billed by use. If you cannot open Cowork, ask them. [The billing detail](docs/details.md#what-you-need)
+- **A laptop or desktop.** Bots you upload do not run on a phone.
 
-## Install a bot in about two minutes
+## Add any bot in four steps
 
-1. Download the bot's `.zip` from [`dist/`](dist/).
-2. In Cowork, open **Customize** in the **left navigation**, then the **Skills** tab.
+1. Find a bot below and download its zip from [`dist/`](dist/).
+2. In Cowork, open **Customize**, then the **Skills** tab.
 3. Select the arrow next to **Add**, then **Upload skill**, and choose the file.
-4. Cowork validates it and saves it to your OneDrive at `/Documents/Cowork/skills/`.
-5. **Start a new conversation.** Skills are discovered when a session begins, so one already open
-   will not see it.
+4. Start a **new** conversation (an open one will not see the bot) and ask for the job in your own words.
 
-Then open the bot's `skill/references/config.md`, which is where the thresholds, names and
-projects live. One skill serves many people because that file differs.
+Each bot has a settings file, `references/config.md`, for names, projects and limits. You can change it later, then start a new conversation.
 
-**Read before you upload.** Microsoft's own note: a skill runs as instructions to the AI, so
-only upload skills from sources you trust, and Microsoft does not validate custom skills created
-by users. Everything here is plain text; open the zip and read `SKILL.md` first. It takes about
-two minutes.
+**Showing a colleague?** Every bot has a one-page PDF written for someone who has never heard of Cowork. Start with [`00-start-here.pdf`](guides/00-start-here.pdf), or send [`all-bots.pdf`](guides/all-bots.pdf) for the lot.
 
-**Test before you schedule.** Run a skill once on a quiet period and read what comes back before
-anyone puts it on a clock. After editing `references/config.md`, re-upload or edit in place, then
-start a **new** conversation: changes apply to new sessions only.
-
-Full detail, including the manual OneDrive route: [docs/install.md](docs/install.md).
-
-## Sending one to a colleague
-
-[`guides/`](guides/) holds a one-page PDF for every bot, written for someone who has never
-heard of Cowork: what it is, what this bot does, the five steps to install it, and what it will
-never do without asking. Start with
-[`00-start-here.pdf`](guides/00-start-here.pdf), or send
-[`all-bots.pdf`](guides/all-bots.pdf) for the lot.
-
-They are generated from the `SKILL.md` files, so they cannot quietly drift from the skills they
-describe. How that works, and the two blocks that are written by hand instead:
-[guides/README.md](guides/README.md).
-
-## The budget nobody mentions
-
-You can hold **50 custom skills** but only **25 scheduled prompts**. Skills are cheap, schedules
-are scarce. Every bot here runs on demand, and a schedule is optional unless the bot card argues
-for one. Installing all 23 costs under half your skill allowance.
-
-## AI at Work newsletter, and a free course
-
-📬 **AI at Work** is a biweekly briefing on Microsoft Copilot and enterprise AI: verified news,
-tested prompts, and one honest insight. When something in this repo stops being true because
-Microsoft changed it, that is where the correction gets explained rather than quietly committed.
-👉 **[Subscribe free](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=newsletter)**.
-No spam, no fluff, unsubscribe anytime.
-
-🎓 **AI Quick Start Essentials** is a free 35-minute course on using AI at work without creating
-a governance problem for someone else to find.
-👉 **[Start the free course](https://trainings.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=course)**:
-no credit card, you just need an account.
+**New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=hero) is a free, printable page on how to ask Copilot for what you want. Switching Cowork on for the first time? The [Day-0 Readiness Gate](https://www.kesslernity.com/copilot-day0-readiness?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=day0) is the eight pass-or-fail checks to settle first.
 
 ---
 
-## The catalog
+## Pick a bot by what you need done
 
 <!-- CATALOGUE:start -->
 **23 bots in 8 packs.** Every one ships as an upload-ready archive in `dist/`.
@@ -140,75 +71,20 @@ no credit card, you just need an account.
 
 ---
 
-## What is deliberately absent
+## What these bots will and will not do
 
-Four of the seven published Grok Bot roles are not here, because they need a terminal, a staging
-environment or an ad platform, and Cowork has none of those. The reasoning and the right
-alternative tool for each is in [docs/portability.md](docs/portability.md).
+- They **read and prepare first**. Sending an email, posting in Teams or deleting anything waits for your yes, every time.
+- They **stay quiet when nothing needs you**, rather than inventing a finding.
+- They are plain text you can read before you upload. Microsoft does not check custom skills, so open the zip and read `SKILL.md` first.
+- Nothing here is for safety sign-offs such as permits to work or inspections. AI prepares, people decide.
 
-Nine more were cut because **Microsoft already ships them**. Legal for Cowork carries 20 skills
-including `extract-obligations-and-deadlines`; Sales for Cowork carries 9 including
-`pipeline-prioritizer`. A contract-obligation bot here would be a worse copy of something already
-in your tenant. Nine others were cut because they duplicate skills in
-[awesome-copilot-cowork-skills](https://github.com/kesslernity/awesome-copilot-cowork-skills),
-which is a sibling repository and the place to look for inbox triage, meeting prep and
-transcript-to-actions.
+Run a bot once and read what comes back before anyone puts it on a schedule.
 
-A catalog is more useful when it says what it is not.
-
-## The shape every bot passes
-
-A workflow that survives past the demo has five marks, and a bot that fails three of them is not
-in this repo:
-
-- **One narrow job**, nameable in eight words
-- **A recurring trigger**, or an honest "on demand"
-- **An obvious definition of done**
-- **Reviewable in seconds**
-- **Silence as the success state**
-
-That last one is required in every `SKILL.md` and tested in every `tests.md`. A bot that
-manufactures a finding to look useful teaches its reader to stop reading it.
-
-## Safety boundary
-
-Nothing here advises using AI for safety authorisation: permit to work, lock-out tag-out, confined
-space, job safety analysis, incident classification or inspection sign-off. AI prepares, people
-decide. Those records live in systems Cowork cannot reach, and that is the correct arrangement.
-
-## Other things I make
-
-Everything in this repo is free under the MIT licence below, and stays free. Elsewhere:
-
-- **[Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_instruction_block)**
-  ($19): twelve patterns for writing an instruction block, and the failure modes behind each one.
-  The closest paid thing to what the `SKILL.md` files here are doing, for when your own one is
-  not behaving.
-- **[The M365 Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_kit)**
-  ($97): IT prerequisites, governance before you publish, a 90-day rollout roadmap, field guides
-  and agent templates. Org-wide internal use is included in the price, not a seat upgrade.
-- **[The Copilot Rollout Bundle](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_bundle)**
-  ($134): the Deployment Kit with The Real Cost of Copilot and the Honest Kit, which is $31 less
-  than the three apart.
-
-## Repository
-
-| Path | What |
-|---|---|
-| `packs/<pack>/<bot>/` | The bot: card, skill, prompts, examples, tests |
-| `dist/` | Upload-ready archives, one per bot |
-| `guides/` | A shareable one-page PDF per bot, plus a cover page and a bundle |
-| `docs/` | Conversion guide, portability verdicts, governance, install, writing your own |
-| `research/` | The verified facts behind every claim, with sources and access dates |
-| `templates/bot-template/` | Copy-me skeleton |
-| `tools/` | `lint_skills.py` validates and builds; `build_readmes.py` generates this table; `build_guides.py` renders the PDFs |
-
-Contributions and corrections welcome. If something here contradicts Microsoft's documentation,
-the documentation wins: open an issue and it gets fixed.
+Where the designs come from, what Cowork costs, why some bots are left out, and how the repository is laid out: [docs/details.md](docs/details.md). The designs are adapted from patterns in Grok Bot; what changed is in [docs/conversion-guide.md](docs/conversion-guide.md).
 
 ---
 
-## More from Kesslernity
+## More from the same author
 
 This repo is free and stays free. If it was useful, the rest of the shelf.
 
@@ -272,7 +148,30 @@ Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.
 
 Independent and vendor-neutral. Not affiliated with Microsoft, xAI, Cursor or Mistral AI.
 
+**Paid**
+
+- **[Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_instruction_block)**
+  ($19): twelve patterns for writing an instruction block, and the failure modes behind each one.
+  The closest paid thing to what the `SKILL.md` files here are doing, for when your own one is
+  not behaving.
+- **[The M365 Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_kit)**
+  ($97): IT prerequisites, governance before you publish, a 90-day rollout roadmap, field guides
+  and agent templates. Org-wide internal use is included in the price, not a seat upgrade.
+- **[The Copilot Rollout Bundle](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_bundle)**
+  ($134): the Deployment Kit with The Real Cost of Copilot and the Honest Kit, which is $31 less
+  than the three apart.
+- **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=first_screen_paid)** with code KITORG26: 15% off until 31 December 2026, $82.45.
+
+**Newsletter and a free course**
+
+- 📬 **AI at Work** is a biweekly briefing on Microsoft Copilot and enterprise AI: verified news, tested prompts, and one honest insight. When something in this repo stops being true because Microsoft changed it, that is where the correction gets explained. **[Subscribe free](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=newsletter)**.
+- 🎓 **AI Quick Start Essentials** is a free 35-minute course on using AI at work without creating a governance problem for someone else to find. **[Start the free course](https://trainings.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=course)**: no credit card, you just need an account.
+
+
 ---
+
+Contributions and corrections welcome. If something here contradicts Microsoft's documentation,
+the documentation wins: open an issue and it gets fixed.
 
 **Licence: MIT.** See [LICENSE](LICENSE).
 
