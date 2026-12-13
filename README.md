@@ -150,17 +150,19 @@ Independent and vendor-neutral. Not affiliated with Microsoft, xAI, Cursor or Mi
 
 **Paid**
 
-- **[Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_instruction_block)**
+- **[Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo/BLOCK12?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_instruction_block)**
   ($19): twelve patterns for writing an instruction block, and the failure modes behind each one.
   The closest paid thing to what the `SKILL.md` files here are doing, for when your own one is
-  not behaving.
-- **[The M365 Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_kit)**
+  not behaving. Code BLOCK12, 15% off until 31 December 2026: $16.15.
+- **[The M365 Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_kit)**
   ($97): IT prerequisites, governance before you publish, a 90-day rollout roadmap, field guides
   and agent templates. Org-wide internal use is included in the price, not a seat upgrade.
-- **[The Copilot Rollout Bundle](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_bundle)**
+- **[The Copilot Rollout Bundle](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_bundle)**
   ($134): the Deployment Kit with The Real Cost of Copilot and the Honest Kit, which is $31 less
-  than the three apart.
+  than the three apart. Code BUNDLEQ4, 15% off until 31 December 2026: $113.90.
 - **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=first_screen_paid)** with code KITORG26: 15% off until 31 December 2026, $82.45.
+
+**Which one first:** the Design Guide if your bots misbehave, the Deployment Kit if you are taking Copilot to the whole tenant.
 
 **Newsletter and a free course**
 
