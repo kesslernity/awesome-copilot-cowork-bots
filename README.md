@@ -35,6 +35,8 @@ Each bot has a settings file, `references/config.md`, for names, projects and li
 
 **New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=hero) is a free, printable page on how to ask Copilot for what you want. Switching Cowork on for the first time? The [Day-0 Readiness Gate](https://www.kesslernity.com/copilot-day0-readiness?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=day0) is the eight pass-or-fail checks to settle first.
 
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
 ---
 
 ## Pick a bot by what you need done
@@ -160,7 +162,6 @@ Independent and vendor-neutral. Not affiliated with Microsoft, xAI, Cursor or Mi
 - **[The Copilot Rollout Bundle](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=paid_bundle)**
   ($134): the Deployment Kit with The Real Cost of Copilot and the Honest Kit, which is $31 less
   than the three apart. Code BUNDLEQ4, 15% off until 31 December 2026: $113.90.
-- **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=cowork_bots_repo&utm_content=first_screen_paid)** with code KITORG26: 15% off until 31 December 2026, $82.45.
 
 **Which one first:** the Design Guide if your bots misbehave, the Deployment Kit if you are taking Copilot to the whole tenant.
 
