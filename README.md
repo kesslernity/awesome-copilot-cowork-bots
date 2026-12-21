@@ -148,7 +148,7 @@ can do it without a consultant:
 
 Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-cowork-bots&utm_content=footer) licenses the kits for paid client work.
 
-Independent and vendor-neutral. Not affiliated with Microsoft, xAI, Cursor or Mistral AI.
+Independent. Not affiliated with Microsoft, xAI, Cursor or Mistral AI.
 
 **Paid**
 
